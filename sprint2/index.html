@@ -264,7 +264,7 @@
           <p>Atura tots els processos de la missió que encara quedin i comprova que no en queda cap.</p>
           <img src="../img/GP45.png" alt="g45">
         </article>
-
+    <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
 <!-- -------------------------------------- FORMATEIG ------------------------ -->
         <article class="apartat" id="apartat3">
           <h2><b>Tipus de formateig</b></h2>
@@ -304,6 +304,7 @@
           <P>Per últim, reiniciem l’ordinador i verifiquem que aquesta segueixi muntada.</P>
           <img src="../img/F11.png" alt="c11">
         </article>
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
 
 <!-- -------------------------------------- GESTIO USUARIS 2na PART ------------------------ -->
         <article class="apartat" id="apartat4">
@@ -401,106 +402,88 @@
           <p>Busca tots els programes del sistema que tenen el bit SUID.</p>
           <img src="../img/imag33.png" alt="G11">
         </article>
-    
+     <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+
          <!-- -------------------------------------- GESTIÓ PROCESSOS 3ra PART ------------------------ -->
 
         <article class="apartat" id="apartat5">
           <h2><b>Gestió de processos 3ra part</b></h2>
-          <p><b>Repte0</b></p>
-          <p>Per veure les carpetes ocultes podem fer <b>ctrl+H</b> o fer clic damun de les 3 ralles i seleccionar l'opció per veure els fitxers ocults.</p>
-          <img src="../img/GuRept01.png" alt="G11">
-          <img src="../img/GUp2Rept02.png" alt="G11">
+          
+          <p>Al utilitzar el parametre <b>-a</b> <i>(all)</i> surten els noms que comencen per punt. Són els fitxers i carpetes ocults. El . és la carpeta on ets i el .. és la de sobre.</p>
+          <img src="../img/S1Ugestio3/lsa.png" alt="u1">
 
-          <p>Començarem mirant que tenim a la carpeta personal de l’usuari actual.</p>
-          <img src="../img/imag33.png" alt="G11">
+          <p>Mira la carpeta model, /etc/skel , amb detalls.</p>
+          <img src="../img/S1Ugestio3/lsaskel.png" alt="u2">
 
-          <p>Al utilitzar el parametre -a (all) surten els noms que comencen per punt. Són els fitxers i carpetes ocults. El . és la carpeta on ets i el .. és la de sobre.</p>
-          <img src="../img/imag33.png" alt="G11">
+          <p>Comprova que el <b>.bashrc</b> d'en Pau és una còpia exacta del model. Com que <b>diff</b> no diu res, vol dir que els dos fitxers són iguals.</p>
+          <img src="../img/S1Ugestio3/diff.png" alt="u3">
 
-          <p>Mira la carpeta model <b>/etc/skel </b> amb detalls.</p>
-          <img src="../img/imag33.png" alt="G11">
-
-          <p>Mira la carpeta d'en Pau. Com que és d'un altre usuari, ho farem amb <b>sudo.</b> Hi ha els mateixos tres fitxers, però ara són de <b>pau</b>. Es van copiar de <b>/etc/skel</b> al crear-lo.</p>
-          <img src="../img/imag33.png" alt="G11">
-
-          <p>Comprova que el <b>.bashrc</b> d'en Pau és una còpia exacta del model. Com que <i>diff</i> no diu res, vol dir que els dos fitxers són iguals.</p>
-          <img src="../img/imag33.png" alt="G11">
-
-          <p>Mira el teu <b>.profile</b>. El primer tros diu <i>si el shell és bash i existeix el .bashrc , llegeix-lo.</i>El segon diu <i>si tens una carpeta bin a la teva carpeta, afegeix-la al PATH </i>
-          que és la llista de carpetes on bash busca les ordres.</p>
-          <img src="../img/imag33.png" alt="G11">
-
-          <p>Buscarem els àlies del teu <b>.bashrc</b>. Un àlies és un nom curt que substitueix una ordre més llarga.</p>
-          <img src="../img/imag33.png" alt="G11">
+          <p>Buscarem els àlies del teu .bashrc . Un àlies és un nom curt que substitueix una ordre més llarga.</p>
+          <img src="../img/S1Ugestio3/grepalias.png" alt="u4">
 
           <p>Prova l'àlies <b>ll</b> i pregunta a bash què és.</p>
-          <img src="../img/imag33.png" alt="G11">
+          <img src="../img/S1Ugestio3/typell.png" alt="u5">
 
           <p>Mira quantes ordres recorda l'historial, les que recuperem amb la fletxa amunt.</p>
-          <img src="../img/imag33.png" alt="G11">
+          <img src="../img/S1Ugestio3/HIST.png" alt="u6">
 
-          <p>Mira el <b>.bash_logout</b>. La primera línia diu que s'executa quan surts d'un shell de login. El que fa és netejar la pantalla, però només en una consola de text.</p>
-          <img src="../img/imag33.png" alt="G11">
+          <p>Per provar el álies nou dins de la terminal actual el carregarem amb:</p>
+          <img src="../img/S1Ugestio3/ADMIN.png" alt="u7">
 
-          <p><b>Repte1</b></p>
-          <p>Fes servir type amb la , cd i nano . Quina de les tres és un àlies, quina és una ordre interna de bash (builtin) i quina és un programa? Inclou-ho a la captura 2.</p>
-          <p><b>type la</b>és un álies, el terminal torna una resposta indicant el alies.</p>
-          <p><b>cd</b> és una ordre interna, ja que el terminal torna.</p>
-          <p><b>nano</b> és un programa, exactament un editor de text.</p>
-          <img src="../img/imag33.png" alt="G11">
+          <p>Entra com a pau i provarem el álias <b>nous.</b> Cada usuari té el seu <b>.bashrc</b> , i només has canviat el de l’usuari <b>sofia</b> llavors <b>pau</b> no el tindrá.</p>
+          <img src="../img/S1Ugestio3/nouspau.png" alt="u8">
 
-          <p></p>
-          <img src="../img/imag33.png" alt="G11">
+          <p>Pregunta a bash si el teu terminal és un shell de login.</p>
+          <img src="../img/S1Ugestio3/shoptshell.png" alt="u9">
 
-          <p></p>
-          <img src="../img/imag33.png" alt="G11">
+          <p>Al sortir d’aquesta shell bash diu logout perquè surts d'un shell de login. En aquest moment executa el .bash_logout .</p>
+          <img src="../img/S1Ugestio3/missatgeexit.png" alt="u10">
 
-          <p></p>
-          <img src="../img/imag33.png" alt="G11">
+          <p>Mirar com ha quedat el kit.</p>
+          <img src="../img/S1Ugestio3/laskelkit.png" alt="u11">
 
-          <p></p>
-          <img src="../img/imag33.png" alt="G11">
+          <p>Compara el <b>.bashrc</b> model amb la còpia que has fet abans de canviar-lo.</p>
+          <img src="../img/S1Ugestio3/diffbashcrs.png" alt="u12">
 
-          <p></p>
-          <img src="../img/imag33.png" alt="G11">
+          <p>Entra com a ona. El missatge surt del seu <b>.profile</b> i el prompt del seu<b> .bashrc</b> .</p>
+          <img src="../img/S1Ugestio3/suona.png" alt="u13">
 
-          <p></p>
-          <img src="../img/imag33.png" alt="G11">
+          <p>Prova els dos àlies del kit. Al sortir tindrem el missatge de despedida.</p>
+          <img src="../img/S1Ugestio3/ajudaexitona.png" alt="u14">
 
-          <p></p>
-          <img src="../img/imag33.png" alt="G11">
+          <p>Ara mira si la Núria, que ja existia abans del kit, també el té. No hi ha ni <b>BENVINGUDA.txt</b> ni <b>projectes</b> . /etc/skel només es copia en el moment de crear l'usuari, i els comptes antics no noten res.</p>
+          <img src="../img/S1Ugestio3/lsanuria.png" alt="u15">
 
-          <p></p>
-          <img src="../img/imag33.png" alt="G11">
+          <p>Crea en Quim amb <b>useradd</b>. Posa -m perquè tingui carpeta, però no posis -s.</p>
+          <img src="../img/S1Ugestio3/getentpsswdquim.png" alt="u16">
 
-          <p></p>
-          <img src="../img/imag33.png" alt="G11">
+          <p>Mira els valors per defecte de <b>useradd</b>.</p>
+          <img src="../img/S1Ugestio3/useraddD.png" alt="u17">
 
-          <p></p>
-          <img src="../img/imag33.png" alt="G11">
+          <p>Obre el fitxer amb sudo nano i busca amb <i>Ctrl + W</i> el text <b>#EXTRA</b> . Prem Enter i arribaràs a la línia <b>#EXTRA_GROUPS="users"</b> .
+          Canvia aquesta línia i la de <b>#ADD_EXTRA_GROUPS=0</b> , que és una mica més avall. Treu el <b>#</b> de cadascuna i canvia el valor perquè quedin així.</p>
+          <img src="../img/S1Ugestio3/adduserconf.png" alt="u18">
 
-          <p></p>
-          <img src="../img/imag33.png" alt="G11">
+          <p>Crea a Biel Mas amb adduser com has fet amb l'Ona.</p>
+          <img src="../img/S1Ugestio3/adduserbiel.png" alt="u19">
 
-          <p></p>
-          <img src="../img/imag33.png" alt="G11">
+          <p>Compara els grups d'en Biel i de l'Ona.
+          En Biel ha entrat sol a <b>pixelforge</b>. L'Ona no, perquè la vas crear abans de canviar la regla.</p>
+          <img src="../img/S1Ugestio3/ids.png" alt="u20">
 
-          <p></p>
-          <img src="../img/imag33.png" alt="G11">
+          <p>Comprova el canvi.</p>
+          <img src="../img/S1Ugestio3/grepPASS.png" alt="u21">
 
-          <p></p>
-          <img src="../img/imag33.png" alt="G11">
+          <p>Mira la caducitat de la seva contrasenya. Torna a mirar la de l'Ona.</p>
+          <img src="../img/S1Ugestio3/chagel.png" alt="u22">
+        </article>
+          <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
 
-          <p></p>
-          <img src="../img/imag33.png" alt="G11">
-
-          <p></p>
-          <img src="../img/imag33.png" alt="G11">
-
-          <p></p>
-          <img src="../img/imag33.png" alt="G11">
+<!-- -------------------------------------- Copies de seguretat i automatització ------------------------ -->
+        <article class="apartat" id="apartat6">
+          <h2>Copies de seguretat i automatització</h2>
           
-      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+        </article>
           
     </article>
     <article class="apartat" id="apartat2">
